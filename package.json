@@ -32,7 +32,7 @@
     "@jujulego/jill": "3.1.2",
     "@microsoft/eslint-formatter-sarif": "3.1.0",
     "@tailwindcss/postcss": "4.3.5",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.12",
     "@types/pg": "8.23.1",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
